@@ -76,7 +76,7 @@ def best_search_msg(search_results, query):
                 model="llama3.1:latest", 
                 messages=[{'role': 'system', 'content': sys_msg}, {'role': 'user', 'content': best_msg}]
             )
-            content = response['message']['content']
+            content = int(response['message']['content'])
             return content
         except:
             continue
